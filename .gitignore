@@ -1,0 +1,15 @@
+node_modules/
+dist/
+data/
+.video-build/
+package-lock.json
+.env*
+!.env.example
+*.vault
+*.jsonl
+*.key
+*.pem
+*.p12
+*.pfx
+.DS_Store
+.metadata_never_index

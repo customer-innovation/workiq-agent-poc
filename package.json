@@ -1,0 +1,27 @@
+{
+  "name": "workiq-agent-poc",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Reference proof-of-concept connecting a shared-memory MCP backend to Microsoft Work IQ using Entra Agent Users and delegated user tokens",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "bootstrap": "node scripts/bootstrap-tenant.mjs",
+    "seed": "node scripts/seed-content.mjs",
+    "enroll": "npm run build && node dist/src/enroll-cli.js",
+    "worker": "npm run build && node dist/src/memory-worker.js",
+    "federated-server": "npm run build && node dist/src/federated-mcp-server.js",
+    "report": "npm run build && node dist/src/report.js",
+    "verify": "npm run build && node scripts/verify-identities.mjs",
+    "demo": "npm run build && node scripts/demo.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
