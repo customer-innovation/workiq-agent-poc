@@ -1,0 +1,80 @@
+WEBVTT
+
+00:00:00.550 --> 00:00:04.806
+Here is how Microsoft 365 Copilot connects to your own
+shared-memory server.
+
+00:00:04.846 --> 00:00:07.292
+First, what does your server need to expose?
+
+00:00:07.332 --> 00:00:14.075
+Just one secure web endpoint that checks who is signed in
+with Microsoft Entra, and offers simple read and save
+actions.
+
+00:00:14.115 --> 00:00:25.379
+Next, an admin opens Microsoft 365 Admin Center, goes to
+Copilot, Connectors, and Custom connectors, pastes your
+server's web address, links Microsoft Entra sign-in, and
+deploys it across the company.
+
+00:00:25.419 --> 00:00:31.200
+Copilot automatically discovers your read and save
+actions, and marks the connector ready for everyone.
+
+00:00:32.483 --> 00:00:39.320
+Before Copilot uses the connector for the first time, each
+person turns it on once inside Copilot Chat under
+Settings, then Sources.
+
+00:00:39.360 --> 00:00:42.290
+By default, Copilot asks before saving a new team memory.
+
+00:00:42.330 --> 00:00:48.697
+If you want teammates to save updates without a
+confirmation box every time, switch Write tools to Always
+allow right here.
+
+00:00:49.950 --> 00:00:52.423
+Now watch what happens in an everyday Copilot chat.
+
+00:00:52.463 --> 00:00:57.645
+Lisa opens a fresh conversation and asks a normal project
+question, without ever mentioning the connector.
+
+00:00:57.685 --> 00:01:04.493
+Copilot recognizes that the answer lives in your memory
+server, pulls it automatically, and cites the exact team
+record right in her reply.
+
+00:01:05.717 --> 00:01:08.025
+Now watch live updates across teammates.
+
+00:01:08.065 --> 00:01:12.017
+Adil asks Copilot to save a new beta launch date for
+Project Aurora.
+
+00:01:12.057 --> 00:01:17.242
+Because Always allow is turned on, it writes straight to
+shared memory with zero pop-ups.
+
+00:01:17.282 --> 00:01:24.464
+Seconds later, Lisa opens a brand-new chat, asks about
+Project Aurora, and Copilot immediately returns Adil's
+exact update.
+
+00:01:25.717 --> 00:01:28.213
+Finally, privacy holds on every single call.
+
+00:01:28.253 --> 00:01:34.959
+Because each request carries the signed-in person's
+Microsoft Entra identity, your server filters results per
+person.
+
+00:01:34.999 --> 00:01:40.897
+Here, Adil still gets the shared team vendor answer, while
+Lisa's private budget note comes back empty.
+
+00:01:40.937 --> 00:01:44.529
+Nothing leaks, and nothing had to be copied into Microsoft
+365.

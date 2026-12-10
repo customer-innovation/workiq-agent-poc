@@ -1,0 +1,71 @@
+WEBVTT
+
+00:00:00.550 --> 00:00:10.084
+Now let's flip directions: how to connect your own backend
+to Microsoft Work IQ so it can read emails, Teams chats,
+meetings, and files on demand or on a schedule.
+
+00:00:10.124 --> 00:00:16.074
+Step one: open Microsoft 365 Admin Center, go to Copilot,
+then Cost management, and click Get started.
+
+00:00:16.114 --> 00:00:23.299
+Connect an Azure subscription for pay-as-you-go usage,
+choose whatever monthly spending limit you want, and click
+Activate.
+
+00:00:23.339 --> 00:00:28.702
+That turns Work IQ on across your tenant, with zero
+Microsoft 365 Copilot licenses required.
+
+00:00:29.950 --> 00:00:31.872
+Step two happens in Microsoft Entra.
+
+00:00:31.912 --> 00:00:40.100
+Register an app for your backend, open its permissions,
+search your organization's services for Work IQ, and pick
+the Work IQ read and ask permissions.
+
+00:00:40.140 --> 00:00:43.642
+Then have an admin click Grant admin consent once for the
+tenant.
+
+00:00:43.682 --> 00:00:53.177
+That single Work IQ consent replaces a long checklist of
+separate mail, chat, meeting, and file permissions, and
+our setup script can automate this whole registration for
+you.
+
+00:00:54.450 --> 00:00:58.556
+Step three is the most important design rule: decide who
+your backend acts as.
+
+00:00:58.596 --> 00:01:04.563
+Work IQ turns away generic service accounts at the door so
+company data always stays bounded to real permissions.
+
+00:01:04.603 --> 00:01:09.879
+When an employee asks a question, your backend passes
+through that person's Microsoft Entra sign-in.
+
+00:01:09.919 --> 00:01:18.225
+For scheduled background jobs across a team, create a
+dedicated Microsoft Entra Agent User and add it only to
+the shared channels and folders it should read.
+
+00:01:18.265 --> 00:01:20.351
+Private files stay completely invisible.
+
+00:01:21.583 --> 00:01:23.149
+Step four: verify it is working.
+
+00:01:23.189 --> 00:01:32.429
+Right back in Microsoft 365 Admin Center, both your
+signed-in employee and your background Agent User appear
+as active Work IQ callers, with Microsoft Copilot License
+set to No on both.
+
+00:01:32.469 --> 00:01:38.197
+Check the code links right below this video to drop the
+sign-in flow and Work IQ client straight into your
+backend.
