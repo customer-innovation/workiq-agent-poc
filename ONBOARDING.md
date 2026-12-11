@@ -1,4 +1,4 @@
-# Onboarding Guide: Connecting a Shared-Memory Backend to Microsoft Work IQ
+# Onboarding Guide: Connecting a Shared-Memory Backend to Work IQ
 
 Follow these steps in order to set up Microsoft Work IQ in a Microsoft Entra tenant. Work IQ blocks data calls until step 1 (billing) and step 2 (tenant enablement) are complete.
 

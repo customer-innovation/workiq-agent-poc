@@ -2,7 +2,7 @@
   "name": "workiq-agent-poc",
   "version": "0.1.0",
   "license": "MIT",
-  "description": "Reference proof-of-concept connecting a shared-memory MCP backend to Microsoft Work IQ using Entra Agent Users and delegated user tokens",
+  "description": "Reference proof-of-concept connecting a shared-memory MCP backend to Work IQ using Entra Agent Users and delegated user tokens",
   "type": "module",
   "engines": {
     "node": ">=22.0.0"

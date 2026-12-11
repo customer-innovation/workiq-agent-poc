@@ -6,11 +6,11 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/cit-logo-light.png">
     <source media="(prefers-color-scheme: light)" srcset="docs/assets/cit-logo-dark.png">
-    <img alt="Customer Innovation Team — Built with customers, for what's next" src="docs/assets/cit-logo-dark.png" width="200">
+    <img alt="Customer Innovation Team: Built with customers, for what's next" src="docs/assets/cit-logo-dark.png" width="200">
   </picture>
 </p>
 
-# Microsoft Work IQ + Shared-Memory MCP
+# Work IQ + Shared-Memory MCP
 
 Your team has an internal memory system that holds institutional knowledge. Your people also work all day in Microsoft 365 — Outlook, Teams, OneDrive, and Copilot. This repository proves how to connect the two in **both directions**, with working TypeScript code (zero runtime dependencies), narrated live demos, and a playbook your coding agent can read to wire this into your own codebase.
 

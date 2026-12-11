@@ -1,4 +1,4 @@
-# Agent Adoption Playbook: Microsoft Work IQ + Shared-Memory MCP
+# Agent Adoption Playbook: Work IQ + Shared-Memory MCP
 
 Use this playbook when a human points you at this repository to integrate Microsoft Work IQ and a Custom Federated Copilot Connector into their own codebase. Follow Steps 0 through 4 in order, inspect the target repository before proposing code changes, and deliver both an exact implementation plan and an IT admin request packet.
 

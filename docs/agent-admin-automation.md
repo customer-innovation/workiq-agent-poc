@@ -229,6 +229,6 @@ When all active tests in `data/verify-results.json` pass and `Alice-Private-Draf
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/cit-logo-light.png">
     <source media="(prefers-color-scheme: light)" srcset="./assets/cit-logo-dark.png">
-    <img alt="Customer Innovation Team — Built with customers, for what's next" src="./assets/cit-logo-dark.png" width="180">
+    <img alt="Customer Innovation Team: Built with customers, for what's next" src="./assets/cit-logo-dark.png" width="180">
   </picture>
 </p>
