@@ -108,4 +108,5 @@ npm run federated-server
 - **[Onboarding & Architecture Guide](ONBOARDING.md)** — Manual tenant setup, identity choices, repository layout, and cost/audit model.
 - **[Coding-Agent Adoption Playbook](AGENTS.md)** *(mirror: [`CLAUDE.md`](CLAUDE.md))* — File-by-file codebase mapping, IT admin request packet, and the 6 live-verified gotchas.
 - Licensed under [MIT](LICENSE).
+- *Independent, unofficial open-source reference built against publicly documented Microsoft 365, Entra, and Work IQ APIs using synthetic data. Provided as-is under the MIT License, with no official Microsoft endorsement, support, or SLA.*
 
